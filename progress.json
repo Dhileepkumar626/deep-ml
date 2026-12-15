@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:32:10.054Z",
+  "generated_at": "2026-12-15T11:09:55.570Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -144,6 +144,19 @@
       "path": "math/0127-precision-and-recall-at-a-threshold",
       "first_solved_at": "2026-12-15T09:32:08.917Z",
       "last_pushed_at": "2026-12-15T09:32:08.917Z"
+    },
+    "problem:46": {
+      "kind": "problem",
+      "id": "46",
+      "title": "Implement Precision Metric",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/46",
+      "path": "problems/0046-implement-precision-metric",
+      "first_solved_at": "2026-12-15T11:05:48.290Z",
+      "last_pushed_at": "2026-12-15T11:05:48.290Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
